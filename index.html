@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>🎬 موقع فيلم</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+}
+
+header {
+  background: #111;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.movie-box {
+  margin: 30px auto;
+  max-width: 700px;
+  background: #1c1c1c;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+h2 {
+  margin: 10px 0;
+}
+
+button {
+  background: #e50914;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 10px;
+  font-size: 14px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>🎥 فيلم اليوم</header>
+
+<div class="movie-box">
+  <h2>فيلم تجريبي</h2>
+
+  <!-- رابط فيديو شغال -->
+  <video controls>
+    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+    متصفحك لا يدعم الفيديو
+  </video>
+
+  <p>فيلم تجريبي مجاني بدون حقوق نشر.</p>
+
+  <button onclick="playMovie()">▶ تشغيل الفيلم</button>
+</div>
+
+<footer>
+  تم البرمجة من الموبايل 📱🔥
+</footer>
+
+<script>
+function playMovie() {
+  const video = document.querySelector("video");
+  video.play();
+}
+</script>
+
+</body>
+</html>
